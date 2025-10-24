@@ -367,7 +367,7 @@
         if (status && status.acaoBotao === 'Reenviar') {
             campoAcao.value = 'Reenviado';
         } else {
-            campoAcao.value = 'Corrigido'; // O Apps Script regista 'Corrigido' para o primeiro envio.
+            campoAcao.value = 'Pendente'; // O Apps Script regista 'Corrigido' para o primeiro envio.
         }
 
         document.getElementById('feedbackMessage').innerHTML = '';
@@ -656,4 +656,5 @@
 </body>
 
 </html>
+
 
